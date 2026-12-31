@@ -1,0 +1,364 @@
+{
+  "general": {
+    "language": "ua",
+    "avatarPath": "",
+    "muteSfx": false,
+    "autoUpdate": true,
+    "weatherInterval": 30,
+    "weatherUnit": "metric",
+    "location": {
+      "latitude": 49.71982,
+      "longitude": 23.73854,
+      "city": "Львівський район",
+      "region": "Львівська область",
+      "country_name": "Україна",
+      "country_code": "UA",
+      "timezone": "Europe/Kyiv",
+      "source": "manual",
+      "updated_at": 1798557216
+    },
+    "quickactionsFreeFullscreenEdges": false,
+    "quickactions": false
+  },
+  "syspanel": {
+    "clipExpandProgress": 0,
+    "clipExpanded": false,
+    "clipState": 1
+  },
+  "bar": {
+    "position": "top",
+    "width": 100,
+    "height": 40,
+    "style": "modular",
+    "distinctPills": true,
+    "centerByEdges": true,
+    "time": {
+      "format": "HH:mm:ss"
+    },
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "groupColors": {
+      "g_timedate": "#b0a8b8",
+      "g_kb": "#d4b2bd"
+    },
+    "modules": {
+      "left": [
+        "left",
+        "workspaces",
+        "info",
+        "media"
+      ],
+      "center": [
+        [
+          "timedate",
+          "p:mrquster.dynamic-island/island",
+          "weather"
+        ]
+      ],
+      "right": [
+        "p:serpantinum.radio/radio",
+        "p:archupdater.packages/packages",
+        "tray",
+        [
+          "kb",
+          "wifi",
+          "bt",
+          "vol",
+          "bat"
+        ]
+      ]
+    },
+    "opacity": 100,
+    "menuStyle": "icon",
+    "sysmonStyle": "circle",
+    "wifiStyle": "button",
+    "btStyle": "button",
+    "kbStyle": "button"
+  },
+  "theme": {
+    "fontFamily": "BlexMono Nerd Font Bold",
+    "borderRadius": 10,
+    "activePreset": "Obsidian",
+    "matugen": false,
+    "mode": "dark",
+    "colors": {
+      "base": "#000000",
+      "blue": "#ffffff",
+      "crust": "#000000",
+      "green": "#ffffff",
+      "mantle": "#050505",
+      "maroon": "#808080",
+      "mauve": "#d0d0d0",
+      "overlay0": "#5a5a5a",
+      "overlay1": "#7a7a7a",
+      "overlay2": "#9a9a9a",
+      "peach": "#cccccc",
+      "pink": "#e0e0e0",
+      "red": "#a0a0a0",
+      "sapphire": "#e0e0e0",
+      "subtext0": "#a0a0a0",
+      "subtext1": "#c0c0c0",
+      "surface0": "#1a1a1a",
+      "surface1": "#2a2a2a",
+      "surface2": "#3a3a3a",
+      "teal": "#c0c0c0",
+      "text": "#ffffff",
+      "yellow": "#ffffff"
+    },
+    "blurBackground": true,
+    "blurStyle": "blur",
+    "elementOpacity": 100
+  },
+  "idle": {
+    "enabled": true,
+    "actions": {
+      "dim": {
+        "id": "dim",
+        "timeout": 150,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "dpms": {
+        "id": "dpms",
+        "timeout": 450,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "lock": {
+        "id": "lock",
+        "timeout": 300,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "suspend": {
+        "id": "suspend",
+        "timeout": 600,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      }
+    },
+    "manualInhibit": false,
+    "caffeineStartTime": 0,
+    "caffeineEndTime": 0
+  },
+  "notifications": {
+    "dnd": false,
+    "position": "top right",
+    "sound": true,
+    "soundFile": "/home/pavlo/.local/share/serpantinum/versions/2.8.3-7a3770b9ab78/src/assets/sounds/notifications/Botanica.wav",
+    "defaultStyle": "material"
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "enabled": false,
+        "scale": 1
+      },
+      "HDMI-A-2": {
+        "scale": 0.8,
+        "enabled": false
+      }
+    }
+  },
+  "dock": {
+    "enabled": true,
+    "position": "left",
+    "onTop": true,
+    "elementSize": 38,
+    "floating": false,
+    "background": true,
+    "exclusive": false,
+    "autohide": false,
+    "smartAutohide": true,
+    "autohideTimeout": 950,
+    "editing": false,
+    "apps": [
+      {
+        "name": "Brave",
+        "comment": "Доступ до Інтернету",
+        "desktop_id": "brave-browser",
+        "icon": "brave-desktop"
+      },
+      {
+        "name": "Telegram",
+        "comment": "New era of messaging",
+        "desktop_id": "org.telegram.desktop",
+        "icon": "org.telegram.desktop"
+      },
+      {
+        "name": "Spotify (Launcher)",
+        "comment": "",
+        "desktop_id": "spotify-launcher",
+        "icon": "spotify-launcher"
+      },
+      {
+        "name": "Kitty",
+        "comment": "Fast, feature-rich, GPU based terminal",
+        "desktop_id": "kitty",
+        "icon": "kitty"
+      },
+      {
+        "name": "Files",
+        "comment": "Access and organize files",
+        "desktop_id": "ski",
+        "icon": "ski"
+      }
+    ],
+    "overrideBoundsCorrection": false,
+    "enableScrolling": true,
+    "visibleElements": 3,
+    "scrollingElements": 7,
+    "maxVisibleElements": 7,
+    "maxElements": 7,
+    "hoverScale": 120,
+    "cascadeScale": false,
+    "iconsOnly": false,
+    "focusRunning": true,
+    "showRunningIndicators": true,
+    "showRunningApps": false,
+    "runningScope": "auto"
+  },
+  "wallpaperDir": "/home/pavlo/Картинки/Wallpapers",
+  "lockscreen": {
+    "introPool": [
+      "wave",
+      "christmas"
+    ],
+    "promptBackdropMode": "wallpaper",
+    "wallpaperBlur": 60
+  },
+  "wallpaperCarousel": {
+    "enabled": false
+  },
+  "osd": {
+    "showKeyboardLayout": true
+  },
+  "plugins": {
+    "serpantinum.radio": {
+      "enabled": true,
+      "revoked": [],
+      "settings": {
+        "barText": "station",
+        "station": {
+          "id": "37acc36e-e070-4225-9d9f-d3c3610470fd",
+          "name": "Iran International (HTTPS stream)",
+          "url": "https://stream.radiojar.com/iintl_c",
+          "logo": "https://www.iranintl.com/favicon.ico",
+          "place": "Iran",
+          "tags": ""
+        },
+        "favourites": [
+          {
+            "id": "e75c8795-d8e6-456e-a0b2-6f5992966969",
+            "name": "Хіт FM",
+            "url": "https://online.hitfm.ua/HitFM_HD",
+            "logo": "https://www.hitfm.ua/static/img/fav-icon/apple-icon-120x120.png",
+            "place": "Ukraine",
+            "tags": "pop"
+          },
+          {
+            "id": "1f900b9a-ea3b-4eac-9505-1df5bef175be",
+            "name": "Люкс FМ 103.1",
+            "url": "http://icecastdc.luxnet.ua/lux_mp3_128",
+            "logo": "https://lux.fm/favicons/apple-touch-icon.png",
+            "place": "Ukraine",
+            "tags": ""
+          },
+          {
+            "id": "7dd71b85-139b-4362-81b1-4206133a517c",
+            "name": "Hindi Gold Radio",
+            "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
+            "logo": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
+            "place": "India",
+            "tags": ""
+          },
+          {
+            "id": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
+            "name": "BIG 92.7 FM",
+            "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
+            "logo": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
+            "place": "India",
+            "tags": ""
+          }
+        ]
+      }
+    },
+    "dantyro.window-meter": {
+      "enabled": true,
+      "revoked": []
+    },
+    "archupdater.packages": {
+      "enabled": true,
+      "revoked": []
+    },
+    "ignatiliya.widget-tilt": {
+      "enabled": true,
+      "revoked": []
+    },
+    "nathant.orbital-weather": {
+      "enabled": true,
+      "revoked": []
+    },
+    "mrquster.dynamic-island": {
+      "enabled": true,
+      "revoked": [],
+      "settings": {
+        "autoOpacity": false,
+        "studioLayout": {
+          "opacity": 100
+        },
+        "barMode": true,
+        "buildWatch": true,
+        "taskInput": true,
+        "followTheme": false,
+        "islandWidth": 328,
+        "idleClock": false
+      }
+    },
+    "ignatiliya.music-search": {
+      "enabled": false,
+      "revoked": [],
+      "settings": {
+        "app": "spotify_web"
+      }
+    },
+    "ignatiliya.widget-eraser": {
+      "enabled": true,
+      "revoked": [
+        "exec",
+        "network"
+      ],
+      "settings": {
+        "kinds": {
+          "/home/pavlo/Картинки/Wallpapers/ddg_4_1789845986284776529.jpg": "depth"
+        }
+      }
+    },
+    "yeppy-max.depth": {
+      "enabled": true,
+      "revoked": []
+    }
+  },
+  "weatherAlerts": {
+    "dailyForecast": true
+  },
+  "widgets": {
+    "hideBarInRedactor": false
+  }
+}
